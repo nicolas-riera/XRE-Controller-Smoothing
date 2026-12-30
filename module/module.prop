@@ -1,0 +1,6 @@
+id=xre_controller_smoothing
+name=XRE Controller Smoothing
+version=v1.0
+versionCode=1
+author=XRE-Shell
+description=VIVE XR Elite : règle le lissage des manettes (0 brut, 1 origine, 2 léger 60 Hz, 3 fort 20 Hz). Sans effet tant que le niveau reste sur 1.
